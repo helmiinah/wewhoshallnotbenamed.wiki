@@ -1,1 +1,6 @@
-Welcome to the wewhoshallnotbenamed wiki! here we will keep book of working hours.
+Here we will keep book of working hours.
+
+
+Date     | Hours | Who  | What  
+-------- |:-------:|:-----:|------
+28.1.    | 2     | Everyone |start of week 2's task
