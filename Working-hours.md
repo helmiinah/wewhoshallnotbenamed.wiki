@@ -8,3 +8,4 @@ Date     | Hours | Who  | What
 30.1.    | 1.5   | Helmiina | handled longer queries without parentheses
 1.2.     | 2     | Jusu     | handled the 'not unknown'-type queries
 2.2.     | 0.5   | Jusu     | improvements for queries with not-terms
+2.2.     | 2.25   | Laura    | basic cases for queries wit OOV words and parenthesis, small touch-ups
