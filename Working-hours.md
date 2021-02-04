@@ -12,3 +12,4 @@ Date     | Hours | Who  | What
 2.2.     | 2.25  | Laura    | basic cases for queries with OOV words and parenthesis, small touch-ups
 3.2.     | 0.25  | Jusu     | fixed a bug with OR-queries
 3.2.     | 0.25  | Helmiina | cleaned code and generalized a rule concerning and-queries and OOV-words
+4.2.     | 0.4   | Essi     | added module variables and tried to research handling of OOV-words
