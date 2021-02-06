@@ -15,4 +15,4 @@ Date     | Hours | Who  | What
 4.2.     | 0.4   | Essi     | added module variables and tried to research handling of OOV-words
 4.2.     | 2     | Everyone | fixing code for week 2 and getting started with week 3's tasks 
 4.2.     | 2     | Laura    | structure refactoring, improvements to UI, the option to use both exact and stemmed search (separately) 
-6.2.     | 2     | Essi     | covered combined search for stemmed & exact, separated functionalities into their own functions
+6.2.     | 2     | Essi     | covered preliminary combined search for stemmed & exact, separated functionalities into their own functions
