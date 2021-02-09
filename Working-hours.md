@@ -16,5 +16,5 @@ Date     | Hours | Who  | What
 4.2.     | 2     | Everyone | fixing code for week 2 and getting started with week 3's tasks 
 4.2.     | 2     | Laura    | structure refactoring, improvements to UI, the option to use both exact and stemmed search (separately) 
 5.2.     | 2     | Helmiina | implemented exact multi-word search
-9.2.     | 1     | Jusu     | fixed a bug with exact match n-gram queries
 6.2.     | 2     | Essi     | covered preliminary combined search for stemmed & exact, separated functionalities into their own functions
+9.2.     | 1     | Jusu     | fixed a bug with exact match n-gram queries
