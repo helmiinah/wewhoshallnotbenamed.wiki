@@ -18,3 +18,4 @@ Date     | Hours | Who  | What
 5.2.     | 2     | Helmiina | implemented exact multi-word search
 6.2.     | 2     | Essi     | covered preliminary combined search for stemmed & exact, separated functionalities into their own functions
 9.2.     | 1     | Jusu     | fixed a bug with exact match n-gram queries
+9.2.     | 2     | Jusu     | implemented a simple wildcard search
