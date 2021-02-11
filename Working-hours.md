@@ -20,3 +20,4 @@ Date     | Hours | Who  | What
 9.2.     | 1     | Jusu     | fixed a bug with exact match n-gram queries
 9.2.     | 2     | Jusu     | implemented a simple wildcard search
 9.2.     | 0.25  | Helmiina | fixed a bug in exact search
+11.2.    | 2.5   | Everyone | starting tasks for week 4
