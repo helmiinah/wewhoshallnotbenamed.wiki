@@ -21,3 +21,4 @@ Date     | Hours | Who  | What
 9.2.     | 2     | Jusu     | implemented a simple wildcard search
 9.2.     | 0.25  | Helmiina | fixed a bug in exact search
 11.2.    | 2.5   | Everyone | starting tasks for week 4
+11.2.    | 1.75  | Helmiina | better printing for results, individual pages for documents
