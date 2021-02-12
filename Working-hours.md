@@ -22,3 +22,4 @@ Date     | Hours | Who  | What
 9.2.     | 0.25  | Helmiina | fixed a bug in exact search
 11.2.    | 2.5   | Everyone | starting tasks for week 4
 11.2.    | 1.75  | Helmiina | better printing for results, individual pages for documents
+12.2.    | 3     | Laura    | transition from one document back to results, engine choice persistance, tiny UI edits
