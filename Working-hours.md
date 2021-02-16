@@ -24,3 +24,4 @@ Date     | Hours | Who  | What
 11.2.    | 1.75  | Helmiina | better printing for results, individual pages for documents
 12.2.    | 3     | Laura    | transition from one document back to results, engine choice persistance, tiny UI edits
 13.2.    | 1.25  | Essi     | highlight search query in document view page, centered search engine, show number of matches in document 
+16.2.    | 0.75  | Essi     | fixed highlighting search query for boolean search
