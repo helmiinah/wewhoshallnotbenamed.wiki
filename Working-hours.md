@@ -25,3 +25,4 @@ Date     | Hours | Who  | What
 12.2.    | 3     | Laura    | transition from one document back to results, engine choice persistance, tiny UI edits
 13.2.    | 1.25  | Essi     | highlight search query in document view page, centered search engine, show number of matches in document 
 16.2.    | 0.75  | Essi     | fixed highlighting search query for boolean search
+17.2.    | 2.5   | Jusu     | Struggled with HTML and added a tooltip button.
