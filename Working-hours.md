@@ -26,3 +26,4 @@ Date     | Hours | Who  | What
 13.2.    | 1.25  | Essi     | highlight search query in document view page, centered search engine, show number of matches in document 
 16.2.    | 0.75  | Essi     | fixed highlighting search query for boolean search
 17.2.    | 2.5   | Jusu     | Struggled with HTML and added a tooltip button.
+18.2.    | 1     | Essi     | Started exercise by adding button, plot generation function and show/hide functionality for button
