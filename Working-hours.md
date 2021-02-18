@@ -21,7 +21,7 @@ Date     | Hours | Who  | What
 9.2.     | 2     | Jusu     | implemented a simple wildcard search
 9.2.     | 0.25  | Helmiina | fixed a bug in exact search
 11.2.    | 2.5   | Everyone | starting tasks for week 4
-11.2.    | 1.75  | Helmiina | better printing for results, individual pages for documents
+11.2.    | 2     | Helmiina | better printing for results, individual pages for documents, nicer font
 12.2.    | 3     | Laura    | transition from one document back to results, engine choice persistance, tiny UI edits
 13.2.    | 1.25  | Essi     | highlight search query in document view page, centered search engine, show number of matches in document 
 16.2.    | 0.75  | Essi     | fixed highlighting search query for boolean search
