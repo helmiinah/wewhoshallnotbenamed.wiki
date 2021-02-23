@@ -29,3 +29,4 @@ Date     | Hours | Who  | What
 18.2.    | 2.5   | Everyone | Starting tasks for week 5 and brainstorming for ideas for project
 18.2.    | 1     | Essi     | Started exercise by adding button, plot generation function and show/hide functionality for button
 18.2.    | 2     | Helmiina | Basic theme plotting for individual documents
+23.2.    | 1     | Laura    | Final project data research
