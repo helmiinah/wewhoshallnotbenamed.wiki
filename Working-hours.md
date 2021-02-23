@@ -30,3 +30,5 @@ Date     | Hours | Who  | What
 18.2.    | 1     | Essi     | Started exercise by adding button, plot generation function and show/hide functionality for button
 18.2.    | 2     | Helmiina | Basic theme plotting for individual documents
 23.2.    | 1     | Laura    | Final project data research
+23.2.    | 0.5   | Everyone | Final project topic brainstorming
+23.2.    | 1.25  | Helmiina | Collected data for final project and started implementing it to search engine
