@@ -32,3 +32,4 @@ Date     | Hours | Who  | What
 23.2.    | 1     | Laura    | Final project data research
 23.2.    | 0.5   | Everyone | Final project topic brainstorming
 23.2.    | 1.25  | Helmiina | Collected data for final project and started implementing it to search engine
+24.2.    | 1     | Jusu     | Added word cloud plotting of document themes
