@@ -36,4 +36,4 @@ Date     | Hours | Who  | What
 24.2.    | 2     | Laura    | Managed final project backlog, small UI and logic tweaks to search engine
 25.2.    | 3     | Everyone | Final project start: General UI, wine description search implementation
 25.2.    | 1     | Helmiina | Improvements to individual wine page: country flag and winery information
-26.2.    | 0.5   | Laura    | Managing static contents: clean Github, edit .gitignore settings and paths 
+26.2.    | 2     | Laura    | Managing static contents: clean Github, edit .gitignore settings and paths. Widened search to cover also wine name and variety.  Added more info to result listing, UI tweaks
