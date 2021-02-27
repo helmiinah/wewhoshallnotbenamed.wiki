@@ -34,6 +34,7 @@ Date     | Hours | Who  | What
 23.2.    | 1.25  | Helmiina | Collected data for final project and started implementing it to search engine
 24.2.    | 1     | Jusu     | Added word cloud plotting of document themes
 24.2.    | 2     | Laura    | Managed final project backlog, small UI and logic tweaks to search engine
-25.2.    | 3     | Everyone | Final project start: General UI, wine description search implementation
+25.2.    | 3     | Everyone | Final project start: General UI, wine description search implementation, wine animation
 25.2.    | 1     | Helmiina | Improvements to individual wine page: country flag and winery information
 26.2.    | 2     | Laura    | Managing static contents: clean Github, edit .gitignore settings and paths. Widened search to cover also wine name and variety.  Added more info to result listing, UI tweaks
+27.2.    | 1     | Essi | Made new branch for UI change proposals: edited color theme (background, highlighting, borders), centered "no results" text, changed welcome title font theme, slowed wine animation duration
