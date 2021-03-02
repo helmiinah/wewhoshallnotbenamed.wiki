@@ -40,4 +40,4 @@ Date     | Hours | Who  | What
 27.2.    | 1     | Essi | Made new branch for UI change proposals: edited color theme (background, highlighting, borders), centered "no results" text, changed welcome title font theme, slowed wine animation duration
 27.2.    | 1.5   | Helmiina | Added redirect from root to search, fixed some bugs in highlighting, added info to individual wine pages and extended query for highlighting to variety
 2.3.     | 1     | Essi | Investigated bug on search "expensive". Found out that gv_stem.transform([new_query_string]).tocsc() goes wrong in match_stems() function in search_engine.py. Could not resolve yet.
-2.3.     | 0.5   | Essi | Fixed search failure for 'expensive'.
+2.3.     | 0.5   | Essi | Trying to fix bug on search "expensive"
