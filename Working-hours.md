@@ -44,3 +44,4 @@ Date     | Hours | Who  | What
 2.3.     | 2     | Jusu     | Added a slider for filtering matches by price.
 3.3.     | 0.5   | Jusu     | Added a slider for filtering matches by minimum rating.
 3.3.     | 1.5   | Helmiina | Added a link to information about wine variety (to some wines, to be improved) and continued Jusu's work of origin country plotting in search results
+3.3.     | 3.25  | Laura    | Fought an ill-fated battle agains several styling issues and was left with very little but epic tales to tell grandchildren (Did manage to edit search tools and results for cleaner layout and test opening wine pages to different tabs, in the end) 
