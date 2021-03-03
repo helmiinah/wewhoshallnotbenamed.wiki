@@ -37,7 +37,9 @@ Date     | Hours | Who  | What
 25.2.    | 3     | Everyone | Final project start: General UI, wine description search implementation, wine animation
 25.2.    | 1     | Helmiina | Improvements to individual wine page: country flag and winery information
 26.2.    | 2     | Laura    | Managing static contents: clean Github, edit .gitignore settings and paths. Widened search to cover also wine name and variety.  Added more info to result listing, UI tweaks
-27.2.    | 1     | Essi | Made new branch for UI change proposals: edited color theme (background, highlighting, borders), centered "no results" text, changed welcome title font theme, slowed wine animation duration
+27.2.    | 1     | Essi     | Made new branch for UI change proposals: edited color theme (background, highlighting, borders), centered "no results" text, changed welcome title font theme, slowed wine animation duration
 27.2.    | 1.5   | Helmiina | Added redirect from root to search, fixed some bugs in highlighting, added info to individual wine pages and extended query for highlighting to variety
-2.3.     | 1     | Essi | Investigated bug on search "expensive". Found out that gv_stem.transform([new_query_string]).tocsc() goes wrong in match_stems() function in search_engine.py. Could not resolve yet.
-2.3.     | 0.5   | Essi | Trying to fix bug on search "expensive"
+2.3.     | 1     | Essi     | Investigated bug on search "expensive". Found out that gv_stem.transform([new_query_string]).tocsc() goes wrong in match_stems() function in search_engine.py. Could not resolve yet.
+2.3.     | 0.5   | Essi     | Trying to fix bug on search "expensive"
+2.3.     | 2     | Jusu     | Added a slider for filtering matches by price.
+3.3.     | 0.5   | Jusu     | Added a slider for filtering matches by minimum rating.
