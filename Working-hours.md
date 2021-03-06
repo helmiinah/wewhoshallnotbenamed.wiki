@@ -48,3 +48,4 @@ Date     | Hours | Who  | What
 3.3.     | 3.25  | Laura    | Fought an ill-fated battle agains several styling issues and was left with very little but epic tales to tell to grandchildren. (Did manage to edit search tools and results for cleaner layout and test opening wine pages to different tabs, in the end) 
 4.3.     | 0.5   | Everyone | Planning for final week.
 5.3.     | 2     | Helmiina | Added a link to the Wikipedia page of wine variety to individual wine pages (if one exists), added wildcard search words to UI, cleaned code.
+6.3.     | 1     | Essi     | Added requirements and installation instructions, did clean install to test the instructions
