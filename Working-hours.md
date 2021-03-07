@@ -49,3 +49,4 @@ Date     | Hours | Who  | What
 4.3.     | 0.5   | Everyone | Planning for final week.
 5.3.     | 2     | Helmiina | Added a link to the Wikipedia page of wine variety to individual wine pages (if one exists), added wildcard search words to UI, cleaned code.
 6.3.     | 2     | Essi     | Added requirements and installation instructions, did clean install to test the instructions, added suggestion for price-quality ratio addition
+7.3.     | 0.5   | Jusu     | Fixed an issue with overlapping labels in country chart.
