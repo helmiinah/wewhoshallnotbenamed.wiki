@@ -51,3 +51,4 @@ Date     | Hours | Who  | What
 6.3.     | 2     | Essi     | Added requirements and installation instructions, did clean install to test the instructions, added suggestion for price-quality ratio addition
 7.3.     | 0.5   | Jusu     | Fixed an issue with overlapping labels in country chart.
 7.3.     | 3.75  | Laura    | Added function for sorting results by different attributes.
+8.3.     | 1     | Helmiina | Added an image to wine.html, made formatting nicer, cleaned code by deleting repetition and fixing some indentation issues in wine.html
