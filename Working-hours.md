@@ -53,3 +53,4 @@ Date     | Hours | Who  | What
 7.3.     | 3.75  | Laura    | Added function for sorting results by different attributes.
 8.3.     | 1     | Helmiina | Added an image to wine.html, made formatting nicer, cleaned code by deleting repetition and fixing some indentation issues in wine.html
 8.3.     | 2     | Jusu     | Added word cloud plot for search results & fixed a bug with country plotting.
+12.3.    | 0.5   | Laura    | Made engine re-use existing plots instead of recreating them everytime. Small bug hunting.
